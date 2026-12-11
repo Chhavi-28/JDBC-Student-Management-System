@@ -52,3 +52,15 @@ CREATE TABLE students (
 - ResultSet
 - DAO design pattern
 - Connection pooling
+
+## Project Screenshots
+
+### Main Menu
+![Main Menu](screenshots/main-menu.png)
+
+### View All Students
+![View Students](screenshots/view-students.png)
+
+### CRUD Operations
+![CRUD Operations](screenshots/crud-operations.png)
+
