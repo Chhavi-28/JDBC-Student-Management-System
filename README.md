@@ -33,6 +33,18 @@ A console-based Student Management System developed using Java, JDBC, and MySQL.
 4. Configure your MySQL username and password in DBConnection.java.
 5. Run the project using Maven.
 
+CREATE DATABASE backend_practice;
+
+USE backend_practice;
+
+CREATE TABLE students (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(100),
+    age INT,
+    course VARCHAR(100)
+);
+
+
 ## Learning Outcomes
 - JDBC connectivity
 - CRUD operations
